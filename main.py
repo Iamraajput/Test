@@ -6156,6 +6156,9 @@ def run_bot_polling():
 
 def create_progress_bar(current, total, width=30):
     """Create a visual progress bar"""
+    if total == 0:
+        bar = '░' * width
+        return f"[{bar}] 0.0%"
     percentage = current / total
     filled = int(width * percentage)
     bar = '█' * filled + '░' * (width - filled)
