@@ -6,7 +6,7 @@ API_HASH = "7a0b3567c813916acafaa69bf8989f12"  # Your actual API Hash
 PHONE_NUMBER = "917018471344"  # Your phone number (without +)
 
 # Bot token (for regular bot operations)
-BOT_TOKEN = "8067831667:AAG4XGW8w1tZ3ZH-5J6pmqzb9c43FjBsJXs"
+BOT_TOKEN = "8117558252:AAFhfcCSiZGpWW6eERzX_SODDMCVf3w5vzc"
 
 # Channel ID - Your channel
 CHANNEL_ID = "-1002679595778"  # Your channel
